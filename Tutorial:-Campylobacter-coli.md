@@ -21,10 +21,14 @@ Before you start, make sure you have the following:
 
 # Running ClustFinder
 Once your data is prepared, you can run ClustFinder. Here's the basic command:
-> bash clustfinder.sh -s <source> -n <minimum number>  <pairwise_distance.tsv> <SNP>
+```
+bash clustfinder.sh -s <source> -n <minimum number>  <pairwise_distance.tsv> <SNP>
+```
 	
 If you do not need to filter the clusters by isolate source or number, just run the command:
-> bash clustfinder.sh <pairwise_distance.tsv> <SNP>  
+```
+bash clustfinder.sh <pairwise_distance.tsv> <SNP>
+```
 
 In these commands, replace
 <pairwise_distance.tsv> with the path to your input data
@@ -34,7 +38,9 @@ In these commands, replace
 
 Here we used a distance threshold of ≤5 SNPs and filtered the clusters to only include those with ≥3 clinical isolates
 The command used to run ClustFinder with this dataset:
-> `bash clustfinder.sh -s clinical -n 4 coli_ksnp_core_dist-pair.tsv 5`
+```
+bash clustfinder.sh -s clinical -n 4 coli_ksnp_core_dist-pair.tsv 5
+```
 
 
 # Interpreting the Output
