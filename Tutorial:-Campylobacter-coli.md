@@ -10,7 +10,7 @@ The script starts by separating the pairwise comparisons based on the distance a
 Before you start, make sure you have the following:
 1. Installed ClustFinder following the instructions in the README.
 1. Input file containing the pairwise comparisons with genetic distances ()
-* one pairwise comparison per line
+\t-one pairwise comparison per line
 * make sure it is in tab-separated format, with the first column containing the first isolate name, second column containing the second isolate name, and third column containing the distance
 * should not have a header row
 * it must have an empty line at the bottom
