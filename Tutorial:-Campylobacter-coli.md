@@ -10,7 +10,7 @@ The script starts by separating the pairwise comparisons based on the distance a
 Before you start, make sure you have the following:
 1. Installed ClustFinder following the instructions in the README.
 1. Input file containing the pairwise comparisons with genetic distances ()
-\t-one pairwise comparison per line
+* one pairwise comparison per line
 * make sure it is in tab-separated format, with the first column containing the first isolate name, second column containing the second isolate name, and third column containing the distance
 * should not have a header row
 * it must have an empty line at the bottom
@@ -34,12 +34,13 @@ In these commands, replace
 
 Here we used a distance threshold of ≤5 SNPs and filtered the clusters to only include those with ≥3 clinical isolates
 The command used to run ClustFinder with this dataset:
-`bash clustfinder.sh -s clinical -n 4 coli_ksnp_core_dist-pair.tsv 5`
+> `bash clustfinder.sh -s clinical -n 4 coli_ksnp_core_dist-pair.tsv 5`
 
 
 # Interpreting the Output
 After ClustFinder finishes running, it will write its output to the where it was run. 
 The clustering tool identified a total of 104 clusters, three of those remained after filtering. 
+
 
 # Troubleshooting
 If you encounter issues, first check the error message in the console. If you can't resolve your issue, please submit an issue on GitHub.
