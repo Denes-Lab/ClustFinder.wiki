@@ -38,30 +38,27 @@ Copy the two input files from the ClustFinder directory
 cp path/to/ClustFinder/test-datasets/campylobacter-coli/coli_ksnp-core-dist-pair.tsv path/to/ClustFinder/test-datasets/campylobacter-coli/coli_sources.tsv .
 ```
 
-Alternatively, download the input files [here](https://github.com/Denes-Lab/ClustFinder/tree/9b36aa59bef78e26ba630671cec8821971f95b4f/test-datasets/campylobacter-coli) and move them to ``clustfinder-campy-coli/``
+Alternatively, download the input files [here](https://github.com/Denes-Lab/ClustFinder/tree/9b36aa59bef78e26ba630671cec8821971f95b4f/test-datasets/campylobacter-coli) and move them to `clustfinder-campy-coli/`
 
 
 # Running ClustFinder
-Once your data is prepared, you can run ClustFinder. Here's the basic command:
+Once your data is prepared, you can run ClustFinder. Here's the command format:
 ```
-bash clustfinder.sh -s <source> -n <minimum number>  <pairwise_distance.tsv> <SNP>
+bash PATH/TO/ClusterFinder/clustfinder.sh [-s <CATEGORY>] [-n <MIN-NUMBER-FROM-CATEGORY>] <INPUT-PAIRWISE-FILE.tsv> <DISTANCE-THRESHOLD>
 ```
 	
-If you do not need to filter the clusters by isolate source or number, just run the command:
-```
-bash clustfinder.sh <pairwise_distance.tsv> <SNP>
-```
 
-In these commands, replace
-<pairwise_distance.tsv> with the path to your input data
-<SNP> with the distance threshold
-<source> with your defined category like source 
-<minimum number> with the minimum number of isolates belonging to that category
 
-Here we used a distance threshold of ≤5 SNPs and filtered the clusters to only include those with ≥3 clinical isolates
+In the command, replace:  
+`<INPUT-PAIRWISE-FILE.tsv>` with the path/name of your input pairwise distance file  
+`<DISTANCE-THRESHOLD>` with the distance threshold  
+`<CATEGORY>` name of category used for filtering clusters   
+`<MIN-NUMBER-FROM-CATEGORY>` with the minimum number of isolates belonging to that category  
+
+For this tutorial, we will use a distance threshold of ≤5 SNPs and will filter the clusters to only include those with ≥3 clinical isolates.  
 The command used to run ClustFinder with this dataset:
 ```
-bash clustfinder.sh -s clinical -n 4 coli_ksnp_core_dist-pair.tsv 5
+bash clustfinder.sh -s clinical -n 3 coli_ksnp_core_dist-pair.tsv 5
 ```
 
 
