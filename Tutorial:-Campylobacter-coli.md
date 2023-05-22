@@ -8,34 +8,34 @@ The script starts by separating the pairwise comparisons based on the distance a
 
 # Prerequisites
 Before you start, make sure you have done the following:
-
-1. Installed ClustFinder following the instructions in the README.
+* Installed ClustFinder following the [instructions in the README](https://github.com/Denes-Lab/ClustFinder#installation).
 
 
 # Setup
-Create a directory for the analysis
+## Create a directory for the analysis
 ```
 mkdir clustfinder-campy-coli
 ```
 ```
 cd clustfinder-campy-coli/
 ```
+
+## Move input files into the directory
 You will need two input files:
-* Input file containing the pairwise comparisons with genetic distances (coli_ksnp-core-dist-pair.tsv)
+* **Input file containing the pairwise comparisons with genetic distances (coli_ksnp-core-dist-pair.tsv)**
   * one pairwise comparison per line
-  * make sure it is in tab-separated format, with the first column containing the first isolate name, second column containing the second isolate name, and third column containing the distance
+  * make sure it is in tab-separated format (TSV), with the first column containing the first isolate name, second column containing the second isolate name, and third column containing the distance
   * should not have a header row
   * it must have an empty line at the bottom
-  * should be in the same directory where you are running clustfinder.sh 
 
-* user-defined category file for filtering (coli_sources.tsv)
+* **user-defined category file for filtering (coli_sources.tsv)**
   * make sure it is in tab-separated format, with the first column containing isolate name, and second column containing the category for that isolate
+  * It can be anything (e.g., source, location, sampling time, etc.) based on your requirements
   * should be in the same directory where you are running clustfinder.sh 
 
 Copy the two input files from the ClustFinder directory
 ```
-cp path/to/ClustFinder/test-datasets/campylobacter-coli/coli_ksnp-core-dist-pair.tsv .
-cp path/to/ClustFinder/test-datasets/campylobacter-coli/coli_sources.tsv .
+cp path/to/ClustFinder/test-datasets/campylobacter-coli/coli_ksnp-core-dist-pair.tsv path/to/ClustFinder/test-datasets/campylobacter-coli/coli_sources.tsv .
 ```
 
 Alternatively, download the input files [here](https://github.com/Denes-Lab/ClustFinder/tree/9b36aa59bef78e26ba630671cec8821971f95b4f/test-datasets/campylobacter-coli) and move them to ``clustfinder-campy-coli/``
