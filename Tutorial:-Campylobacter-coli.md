@@ -11,12 +11,12 @@ Before you start, make sure you have the following:
 1. Installed ClustFinder following the instructions in the README.
 2. Input file containing the pairwise comparisons with genetic distances ()
 * one pairwise comparison per line
-   * make sure it is in tab-separated format, with the first column containing the first isolate name, second column containing the second isolate name, and third column containing the distance
-   * should not have a header row
-   * it must have an empty line at the bottom
+* make sure it is in tab-separated format, with the first column containing the first isolate name, second column containing the second isolate name, and third column containing the distance
+* should not have a header row
+* it must have an empty line at the bottom
 3. user-defined category file (source.tsv)
-   * make sure it is in tab-separated format, with the first column containing isolate name, and second column containing the category for that isolate
-   * should be in the same directory where you are running clustfinder.sh 
+* make sure it is in tab-separated format, with the first column containing isolate name, and second column containing the category for that isolate
+* should be in the same directory where you are running clustfinder.sh 
 
 
 # Running ClustFinder
